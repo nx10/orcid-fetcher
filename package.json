@@ -1,0 +1,20 @@
+{
+  "name": "orcid-fetcher",
+  "version": "1.0.0",
+  "description": "Automated ORCID data fetcher for personal website",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "orcid-update": "tsx src/main.ts",
+    "orcid-update:prod": "node dist/main.js",
+    "dev": "tsx watch src/main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
